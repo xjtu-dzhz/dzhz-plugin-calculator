@@ -3,8 +3,8 @@
   "id": "dzhz.calc",
   "name": "计算器",
   "summary": "标准与科学两套键盘，使用 EvalEx 计算，支持四则、括号、幂与阶乘、三角与对数、角度制和记忆键，历史记录留在本地。",
-  "version": "0.1.4",
-  "versionCode": 5,
+  "version": "0.2.0",
+  "versionCode": 6,
   "minAppVersionCode": 101,
   "author": {
     "name": "Hz6826",
