@@ -131,9 +131,28 @@ internal class CalcPage(private val store: CalcStore) : PluginPage() {
             Key("M+", "m:m+"),
             Key("M−", "m:m-"),
         )
+    
         return UiRowNode(
-            children = keys.map {
-                UiWeightNode(1f, UiButtonNode(it.label, it.action, UiButtonStyle.Tonal, fillWidth = true))
+            children = keys.map { key ->
+                val style = when (key.action) {
+                    "second" -> if (state.second) {
+                        UiButtonStyle.Filled
+                    } else {
+                        UiButtonStyle.Tonal
+                    }
+    
+                    else -> UiButtonStyle.Tonal
+                }
+    
+                UiWeightNode(
+                    1f,
+                    UiButtonNode(
+                        key.label,
+                        key.action,
+                        style,
+                        fillWidth = true,
+                    ),
+                )
             },
             spacingDp = 6,
         )
